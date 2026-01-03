@@ -1,0 +1,40 @@
+h1{
+    text-align: center;
+}
+#me{
+    background-color: rgb(200, 193, 197);
+}
+.pin{
+    color: darkcyan;
+}
+h3{
+   color: brown; 
+}
+
+*{
+    color: deeppink;
+
+
+}
+.box{
+    box-shadow: 10px;
+}
+.header{
+        background-image: url("../ph imgs/pahar.jpg");
+        height:800px;
+        background-size: cover;
+        background-position: center;
+        padding: 20px;
+
+
+}
+.circle-img{
+             width: 400px;
+             height: 400px;
+             border-radius: 50%;
+             position: absolute;
+             right: 20px;
+             top: 20px;
+             border: 3px solid pink;
+            box-shadow: 2px;
+}
